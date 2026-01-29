@@ -1,0 +1,17 @@
+Inspecting: c:\Users\rajvi\OneDrive - Kumaraguru College of Technology\project\CKD Classifier\ckd_classifier.pkl
+Size: 216473 bytes
+
+=== pickletools.dis ===
+Disassembly failed: at position 913, opcode b'\x0e' unknown
+
+=== Loaded with joblib.load ===
+Type: <class 'sklearn.ensemble._forest.RandomForestClassifier'>
+
+=== Object summary ===
+__class__: <class 'abc.ABCMeta'>
+get_params: <class 'method'>
+classes_: <class 'numpy.ndarray'>
+coef_: <not present or inaccessible>
+intercept_: <not present or inaccessible>
+feature_names_in_: <not present or inaccessible>
+n_features_in_: <class 'int'>

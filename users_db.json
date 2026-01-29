@@ -1,0 +1,42 @@
+{
+  "patients": {
+    "adhishksendll": {
+      "id": "PAT001",
+      "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+      "name": "adhish k senthil",
+      "age": 20
+    },
+    "harish20": {
+      "id": "PAT002",
+      "password": "3a89dcabf2328cd52b9a15c73871169eceb7ba8bd2d1ad7a768ea06027254888",
+      "name": "harish",
+      "age": 20
+    },
+    "nandy": {
+      "id": "PAT003",
+      "password": "a955f1d09de163ddd349dc82cc4253456e68c9df88f5c4acc9477e2f7c873edc",
+      "name": "nandhitha",
+      "age": 27
+    },
+    "niki": {
+      "id": "PAT004",
+      "password": "730c7325bfda917a9bf4ce6f0da0a69a65a77af3a51ccee2b5695ebaef28a292",
+      "name": "Nikil",
+      "age": 21
+    }
+  },
+  "doctors": {
+    "drrajv": {
+      "id": "DOC001",
+      "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+      "name": "rajvickram",
+      "specialization": "Pediatrician"
+    },
+    "john02": {
+      "id": "DOC002",
+      "password": "b4b597c714a8f49103da4dab0266af0ee0ae4f8575250a84855c3d76941cd422",
+      "name": "john",
+      "specialization": "Nephrology"
+    }
+  }
+}

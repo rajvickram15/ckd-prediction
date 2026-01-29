@@ -1,0 +1,2142 @@
+[
+  {
+    "id": 1,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:16:45.146983",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.9,
+      "al": 0.2,
+      "hemo": 14.0,
+      "bp": 80.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.01,
+      "notckd_probability": 0.99,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 2,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:17:03.487366",
+    "inputs": {
+      "age": 20.0,
+      "sc": 1.4,
+      "al": 0.9,
+      "hemo": 11.0,
+      "bp": 96.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 100.0,
+      "ckd_probability": 1.0,
+      "notckd_probability": 0.0,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 3,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:17:46.553230",
+    "inputs": {
+      "age": 20.0,
+      "sc": 1.4,
+      "al": 0.0,
+      "hemo": 11.0,
+      "bp": 96.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 98.0,
+      "ckd_probability": 0.98,
+      "notckd_probability": 0.02,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 4,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:17:47.786507",
+    "inputs": {
+      "age": 20.0,
+      "sc": 1.4,
+      "al": 0.0,
+      "hemo": 11.0,
+      "bp": 96.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 98.0,
+      "ckd_probability": 0.98,
+      "notckd_probability": 0.02,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 5,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:18:00.045677",
+    "inputs": {
+      "age": 20.0,
+      "sc": 1.4,
+      "al": 0.2,
+      "hemo": 11.0,
+      "bp": 96.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 98.0,
+      "ckd_probability": 0.98,
+      "notckd_probability": 0.02,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 6,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:18:11.069689",
+    "inputs": {
+      "age": 20.0,
+      "sc": 1.0,
+      "al": 0.2,
+      "hemo": 11.0,
+      "bp": 96.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 7,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:18:17.602718",
+    "inputs": {
+      "age": 20.0,
+      "sc": 1.0,
+      "al": 0.2,
+      "hemo": 13.0,
+      "bp": 96.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 54.0,
+      "ckd_probability": 0.54,
+      "notckd_probability": 0.46,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 8,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:18:36.448672",
+    "inputs": {
+      "age": 20.0,
+      "sc": 1.0,
+      "al": 0.2,
+      "hemo": 13.0,
+      "bp": 80.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 9,
+    "patient_id": "PAT001",
+    "timestamp": "2025-10-28T19:30:23.925380",
+    "inputs": {
+      "age": 45.0,
+      "sc": 1.0,
+      "al": 0.5,
+      "hemo": 14.0,
+      "bp": 85.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 78.0,
+      "ckd_probability": 0.78,
+      "notckd_probability": 0.22,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 10,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T11:54:59.424286",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 11,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T11:58:59.578206",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 12,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:07:56.184992",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 13,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:10:10.482465",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 14,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:10:22.001158",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 80.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 86.0,
+      "ckd_probability": 0.86,
+      "notckd_probability": 0.14,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 15,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:10:23.212738",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 80.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 86.0,
+      "ckd_probability": 0.86,
+      "notckd_probability": 0.14,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 16,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:10:33.131901",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 13.0,
+      "bp": 80.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 75.0,
+      "ckd_probability": 0.25,
+      "notckd_probability": 0.75,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 17,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:11:06.324119",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 13.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 55.0,
+      "ckd_probability": 0.45,
+      "notckd_probability": 0.55,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 18,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:11:29.973325",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 13.0,
+      "bp": 155.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 19,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:11:41.209700",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 13.0,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 20,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:11:41.308976",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 13.0,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 21,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:11:49.447049",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 13.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 22,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:12:09.642984",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 8.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 100.0,
+      "ckd_probability": 1.0,
+      "notckd_probability": 0.0,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 23,
+    "patient_id": "PAT002",
+    "timestamp": "2025-10-29T14:12:23.463857",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 14.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 24,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-29T15:14:52.174974",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 25,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-29T15:18:06.456148",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 14.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 26,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-29T15:18:08.120182",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 3.0,
+      "hemo": 14.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 27,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-29T15:18:17.129982",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 28,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-29T15:19:34.705169",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 29,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T15:22:34.961252",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 30,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T22:12:20.400263",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 31,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T22:15:22.102769",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 32,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T22:15:37.739764",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 2.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 33,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T23:47:08.313318",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 34,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T23:47:45.828621",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 35,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T23:52:19.990095",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 36,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-30T23:52:23.323835",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 37,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T00:00:41.568627",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 38,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T00:01:38.801782",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 39,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T11:33:47.016646",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 40,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T11:34:46.015518",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 41,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T11:34:57.893610",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 2.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 42,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T11:51:06.763705",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 43,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T11:51:21.694107",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 150.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 44,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T11:53:08.034957",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 45,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T12:04:01.680341",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 46,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T12:05:43.288626",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 47,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:36:48.478957",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 48,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:37:09.433935",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 49,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:42:25.373683",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 50,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:42:34.310143",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 51,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:42:35.825470",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 52,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:42:43.962255",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 53,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:09.403827",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 54,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:10.631721",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 55,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:21.998864",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 56,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:23.213357",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 57,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:26.695933",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 58,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:27.307067",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 59,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:27.447874",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 60,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:27.632051",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 61,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:27.838697",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 62,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:48:38.261892",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 63,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:49:00.404381",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 64,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:50:12.871844",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 65,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:50:18.106830",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 2.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 66,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:50:25.716612",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 67,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:55:16.597399",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 68,
+    "patient_id": "PAT003",
+    "timestamp": "2025-10-31T14:55:29.143231",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 69,
+    "patient_id": "PAT003",
+    "timestamp": "2025-11-01T10:15:41.980023",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 70,
+    "patient_id": "PAT003",
+    "timestamp": "2025-11-01T10:16:04.314060",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 71,
+    "patient_id": "PAT003",
+    "timestamp": "2025-11-01T10:16:19.096875",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 170.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 72,
+    "patient_id": "PAT003",
+    "timestamp": "2025-11-01T10:16:41.126523",
+    "inputs": {
+      "age": 20.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 73,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-01T10:30:45.398993",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 74,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-01T10:44:40.674819",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 75,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-01T11:33:31.633535",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 76,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T10:13:58.037314",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 77,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T10:14:20.437667",
+    "inputs": {
+      "age": 17.0,
+      "sc": 0.8,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 57.0,
+      "ckd_probability": 0.43,
+      "notckd_probability": 0.57,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 78,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T10:14:32.294265",
+    "inputs": {
+      "age": 17.0,
+      "sc": 0.8,
+      "al": 1.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 92.0,
+      "ckd_probability": 0.92,
+      "notckd_probability": 0.08,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 79,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T12:19:13.944476",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 80,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T12:19:21.681189",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 59.0,
+      "ckd_probability": 0.41,
+      "notckd_probability": 0.59,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 81,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T12:19:32.818343",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 2.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 93.0,
+      "ckd_probability": 0.93,
+      "notckd_probability": 0.07,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 82,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T12:19:39.992171",
+    "inputs": {
+      "age": 17.0,
+      "sc": 3.0,
+      "al": 2.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 100.0,
+      "ckd_probability": 1.0,
+      "notckd_probability": 0.0,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 83,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T15:21:21.973531",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 84,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T15:21:34.172619",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 59.0,
+      "ckd_probability": 0.41,
+      "notckd_probability": 0.59,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 85,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T15:21:35.077011",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 59.0,
+      "ckd_probability": 0.41,
+      "notckd_probability": 0.59,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 86,
+    "patient_id": "PD45059",
+    "timestamp": "2025-11-28T15:21:46.336903",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 2.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 93.0,
+      "ckd_probability": 0.93,
+      "notckd_probability": 0.07,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 87,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:46:57.241956",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 88,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:47:07.989665",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 95.0,
+      "ckd_probability": 0.95,
+      "notckd_probability": 0.05,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 89,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:47:43.273073",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 60.0,
+      "ckd_probability": 0.6,
+      "notckd_probability": 0.4,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 90,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:48:13.592770",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 12.0,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 98.0,
+      "ckd_probability": 0.98,
+      "notckd_probability": 0.02,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 91,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:48:46.068016",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 12.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 98.0,
+      "ckd_probability": 0.98,
+      "notckd_probability": 0.02,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 92,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:48:47.230437",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 12.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 98.0,
+      "ckd_probability": 0.98,
+      "notckd_probability": 0.02,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 93,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:48:51.818620",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 59.0,
+      "ckd_probability": 0.59,
+      "notckd_probability": 0.41,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 94,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:49:01.427597",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 1.0,
+      "hemo": 14.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 98.0,
+      "ckd_probability": 0.98,
+      "notckd_probability": 0.02,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 95,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-27T16:49:08.105446",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 14.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 59.0,
+      "ckd_probability": 0.59,
+      "notckd_probability": 0.41,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 96,
+    "patient_id": "PAT003",
+    "timestamp": "2026-01-27T16:50:51.187421",
+    "inputs": {
+      "age": 21.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 12.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 97,
+    "patient_id": "PAT003",
+    "timestamp": "2026-01-27T16:50:52.129473",
+    "inputs": {
+      "age": 21.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 12.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 96.0,
+      "ckd_probability": 0.96,
+      "notckd_probability": 0.04,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 98,
+    "patient_id": "PAT003",
+    "timestamp": "2026-01-27T16:51:03.499520",
+    "inputs": {
+      "age": 21.0,
+      "sc": 1.0,
+      "al": 3.0,
+      "hemo": 12.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 100.0,
+      "ckd_probability": 1.0,
+      "notckd_probability": 0.0,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 99,
+    "patient_id": "PAT003",
+    "timestamp": "2026-01-27T16:51:14.195853",
+    "inputs": {
+      "age": 21.0,
+      "sc": 0.0,
+      "al": 0.0,
+      "hemo": 12.0,
+      "bp": 130.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 94.0,
+      "ckd_probability": 0.94,
+      "notckd_probability": 0.06,
+      "risk_level": "Moderate"
+    }
+  },
+  {
+    "id": 100,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-28T16:16:02.267040",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 101,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-28T16:16:25.643816",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 12.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 56.0,
+      "ckd_probability": 0.44,
+      "notckd_probability": 0.56,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 102,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-29T11:46:05.978922",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 103,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-29T11:46:07.553626",
+    "inputs": {
+      "age": 17.0,
+      "sc": 2.1,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 60.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 99.0,
+      "ckd_probability": 0.99,
+      "notckd_probability": 0.01,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 104,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-29T11:46:23.425059",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 60.0,
+      "ckd_probability": 0.6,
+      "notckd_probability": 0.4,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 105,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-29T11:46:50.283117",
+    "inputs": {
+      "age": 17.0,
+      "sc": 1.0,
+      "al": 1.0,
+      "hemo": 13.0,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 97.0,
+      "ckd_probability": 0.97,
+      "notckd_probability": 0.03,
+      "risk_level": "High"
+    }
+  },
+  {
+    "id": 106,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-29T11:47:05.256263",
+    "inputs": {
+      "age": 21.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.0,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "CKD Risk",
+      "result_class": "ckd",
+      "confidence": 54.0,
+      "ckd_probability": 0.54,
+      "notckd_probability": 0.46,
+      "risk_level": "Low"
+    }
+  },
+  {
+    "id": 107,
+    "patient_id": "PD45059",
+    "timestamp": "2026-01-29T11:47:54.893373",
+    "inputs": {
+      "age": 21.0,
+      "sc": 1.0,
+      "al": 0.0,
+      "hemo": 13.9,
+      "bp": 120.0
+    },
+    "prediction": {
+      "result": "No CKD Risk",
+      "result_class": "notckd",
+      "confidence": 67.0,
+      "ckd_probability": 0.33,
+      "notckd_probability": 0.67,
+      "risk_level": "Low"
+    }
+  }
+]
